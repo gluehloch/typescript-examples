@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",           // Modern JS features
+    "module": "NodeNext",         // Use Node.js ESM loader
+    "rootDir": "src",             // Source files location
+    "outDir": "dist",             // Compiled files output
+    "strict": true,               // Enable all strict type-checking options
+    "esModuleInterop": true,      // Allow default imports from CommonJS
+    "forceConsistentCasingInFileNames": true, // Enforce consistent casing
+    "skipLibCheck": true          // Skip type checking of declaration files
+  },
+  "include": ["src"]
+}
